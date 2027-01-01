@@ -1,4 +1,6 @@
-![White Minimalist Profile LinkedIn Banner](https://github.com/user-attachments/assets/b27679ec-5c45-4758-b757-3fb4c5ac767a)
+<img width="2048" height="768" alt="Teaching Technology" src="https://github.com/user-attachments/assets/50edc787-49cb-4444-a382-e2a582f45b76" />
+
+
 
 
 
