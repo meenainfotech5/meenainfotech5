@@ -7,12 +7,12 @@
 
  # Hi 👋, I'm  Meena AnandhaKrishnan
 
- ## Frontend Developer with a passion for building clean, responsive, and user-friendly web interfaces. I’m currently leveling up my skills in React JS and love turning ideas into interactive, real-world projects. Always exploring new tech and looking forward to collaborating on cool frontend stuff!
+ ## M.Sc. Information Technology postgraduate with a strong academic foundation. Passionate about teaching, mentoring and sharing knowledge. Interested in programming, web technologies and database management. Committed to continuous learning and professional development. Focused on creating meaningful learning experience through technology.
 
  
  
 
-- I’m interested in **Frontend Development**
+- I’m interested in **Teaching, Academic Development and Student Mentoring**
 
 - My portfolio [https://infotechportfolio.netlify.app/](https://infotechportfolio.netlify.app/)  
 
